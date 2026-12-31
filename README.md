@@ -4,6 +4,8 @@
 
 **Android only.** There is no iPhone, iPad, or other iOS version.
 
+Why no iPhone? Putting an app on Apple devices means paying Apple about $100 every year for a developer membership, and I'd rather not deal with that. I'm keeping FPR CTC APP as free as possible, so it's Android only.
+
 The crew-side tablet companion to **FPR CTC**, the desktop control program for the Frostline and Pacific Railroad, Rayron VR's HO-scale fantasy-freelance model railroad. Crews use it on an Android tablet to see their assignments, switch lists, waybills, and facilities, and to check off pickups and deliveries as they work.
 
 ## Download
