@@ -23,12 +23,12 @@ Get the latest APK from the [Releases page](../../releases/latest).
 ## Requirements
 
 - An Android tablet (Android only, no iOS)
-- [FPR CTC desktop](https://github.com/rayronvr/FPR-CTC-desktop) 1.0.0 running on the same network
-- [FPR Bridge](https://github.com/rayronvr/FPR-Bridge) 1.0.0 for the throttle strip
+- [FPR CTC desktop](https://github.com/rayronvr/FPR-CTC-desktop) 1.0.1 running on the same network
+- [FPR Bridge](https://github.com/rayronvr/FPR-Bridge) 1.0.1 for the throttle strip
 
 ## Install
 
-1. Download `FPR-CTC-APP-v1.0.0.apk` to the tablet.
+1. Download `FPR-CTC-APP-v1.0.1.apk` to the tablet.
 2. When Android asks, allow your browser or file manager to install apps.
 3. Open the APK and install it.
 
@@ -38,8 +38,8 @@ Start FPR CTC desktop on the same network. On the app's pairing screen, enter th
 
 ## Verify your download
 
-- SHA-256: `c3bfd98f77f833e4657c93119fb4efc2a1cb00f6b3cabdb4169a0b82820b7b95`
-- Package: `com.frostlinepacific.fpr_ctc_app`, version 1.0.0 (build 16)
+- SHA-256: `0a07c0c498bd059d95420f36391da45e0931bdbc18a59963bacb2744be4328dd`
+- Package: `com.frostlinepacific.fpr_ctc_app`, version 1.0.1 (build 17)
 - Signing certificate SHA-256: `db635bc264740d3247283131e3da447e926eea4a667606856e6659f314fcc164`
 
 ## License
