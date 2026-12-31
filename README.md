@@ -42,6 +42,10 @@ Start FPR CTC desktop on the same network. On the app's pairing screen, enter th
 - Package: `com.frostlinepacific.fpr_ctc_app`, version 1.0.1 (build 17)
 - Signing certificate SHA-256: `db635bc264740d3247283131e3da447e926eea4a667606856e6659f314fcc164`
 
+## Coming next
+
+The next update brings **signal and block logic**. It will arrive as an update to all three FPR programs: [FPR CTC](https://github.com/rayronvr/FPR-CTC-desktop), the FPR CTC APP, and [FPR Bridge](https://github.com/rayronvr/FPR-Bridge).
+
 ## License
 
 Copyright © 2026 Rayron VR. All rights reserved. This repository hosts release downloads only.
