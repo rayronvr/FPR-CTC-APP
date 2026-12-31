@@ -46,6 +46,13 @@ Start FPR CTC desktop on the same network. On the app's pairing screen, enter th
 
 The next update brings **signal and block logic**. It will arrive as an update to all three FPR programs: [FPR CTC](https://github.com/rayronvr/FPR-CTC-desktop), the FPR CTC APP, and [FPR Bridge](https://github.com/rayronvr/FPR-Bridge).
 
+## Future
+
+FPR is still in active development, and parts of it are still being built. Planned future add-ons:
+
+- **Multiple camera detection**
+- **IR (infrared) camera detection**
+
 ## License
 
 Copyright © 2026 Rayron VR. All rights reserved. This repository hosts release downloads only.
