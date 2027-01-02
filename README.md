@@ -52,7 +52,7 @@ FPR is still in active development, and parts of it are still being built. This 
 
 ### Up next
 
-- **Signal logic and block detection**, coming as an update to all three programs
+- **Block detection**, coming as an update to all three programs
 
 ### Future
 
